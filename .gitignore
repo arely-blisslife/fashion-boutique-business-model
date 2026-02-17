@@ -1,0 +1,22 @@
+# System
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# Logs
+*.log
+
+# Sensitive data (no exponer)
+*.env
+secrets/
+credentials/
